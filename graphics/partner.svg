@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="32" fill="#191c1f"/>
+  <circle cx="500" cy="40" r="160" fill="#4c8acc" opacity="0.45"/>
+  <rect x="40" y="56" width="360" height="240" rx="28" fill="#fff"/>
+  <text x="64" y="108" fill="#505a63" font-family="ui-sans-serif,system-ui" font-size="16" font-weight="600">Before you share an account</text>
+  <text x="64" y="164" fill="#191c1f" font-family="ui-sans-serif,system-ui" font-size="34" font-weight="650">Who pays</text>
+  <text x="64" y="214" fill="#191c1f" font-family="ui-sans-serif,system-ui" font-size="34" font-weight="650">a dispute?</text>
+  <text x="64" y="258" fill="#505a63" font-family="ui-sans-serif,system-ui" font-size="16">No password on this form.</text>
+</svg>

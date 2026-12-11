@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="32" fill="#494fdf"/>
+  <circle cx="540" cy="60" r="150" fill="#7f84f6" opacity="0.55"/>
+  <rect x="36" y="70" width="200" height="210" rx="28" fill="#fff"/>
+  <text x="56" y="118" fill="#505a63" font-family="ui-sans-serif,system-ui" font-size="16">Stays</text>
+  <text x="56" y="158" fill="#191c1f" font-family="ui-sans-serif,system-ui" font-size="26" font-weight="650">Checkout</text>
+  <text x="56" y="210" fill="#505a63" font-family="ui-sans-serif,system-ui" font-size="16">Moves later</text>
+  <text x="56" y="246" fill="#191c1f" font-family="ui-sans-serif,system-ui" font-size="22" font-weight="650">One dependency</text>
+  <rect x="260" y="100" width="280" height="150" rx="28" fill="#191c1f"/>
+  <text x="284" y="150" fill="#7f84f6" font-family="ui-sans-serif,system-ui" font-size="16" font-weight="700">EARLY ACCESS</text>
+  <text x="284" y="196" fill="#fff" font-family="ui-sans-serif,system-ui" font-size="28" font-weight="650">Not live yet</text>
+</svg>

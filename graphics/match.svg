@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="32" fill="#4c8acc"/>
+  <circle cx="520" cy="40" r="140" fill="#fff" opacity="0.16"/>
+  <circle cx="80" cy="320" r="120" fill="#3991d8" opacity="0.7"/>
+  <rect x="36" y="48" width="250" height="150" rx="28" fill="#fff"/>
+  <text x="56" y="92" fill="#505a63" font-family="ui-sans-serif,system-ui" font-size="16" font-weight="600">Looking for</text>
+  <text x="56" y="132" fill="#191c1f" font-family="ui-sans-serif,system-ui" font-size="28" font-weight="650">The seller</text>
+  <text x="56" y="166" fill="#505a63" font-family="ui-sans-serif,system-ui" font-size="16">Product, fulfilment, notice</text>
+  <rect x="250" y="110" width="250" height="150" rx="28" fill="#191c1f"/>
+  <text x="270" y="156" fill="#f3efe6" font-family="ui-sans-serif,system-ui" font-size="16" font-weight="600">You get</text>
+  <text x="270" y="198" fill="#fff" font-family="ui-sans-serif,system-ui" font-size="26" font-weight="650">An assessment</text>
+  <text x="270" y="230" fill="#d5e2ef" font-family="ui-sans-serif,system-ui" font-size="15">Not an approval</text>
+</svg>
